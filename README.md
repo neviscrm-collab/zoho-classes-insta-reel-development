@@ -24,8 +24,8 @@ installed in `~/Library/Fonts` or copied into `./fonts/` (fonts are not committe
 |---|---|
 | `reels.py` | Reel list (`REELS`) + the renderer. Add a reel = add one `dict`. |
 | `assets/` | Logos: white Zoho Classes (top-left), Zoho 4-tile (top-right), colour variants. |
-| `closing/closing.html` | Closing animation (logo draw-on → lockup → zoho.to/Classes link). |
-| `closing/end.mp4` | Pre-recorded closing, 5.7 s. Rebuild with `tools/build_closing.py` after editing the HTML. |
+| `closing/closing.html` | Closing animation — verbatim copy of the designer's `classes-logo-animation/index.html`. |
+| `closing/end.mp4` | Pre-recorded closing, 5.7 s. Rebuild with `tools/build_closing.py` after replacing the HTML (reel sizing is injected by the script). |
 | `sources/` | YouTube source `vidya-mandir.mp4` + English captions json3. Raw camera clip for reel 08 is **not** in git (263 MB). |
 | `output/` | Rendered reels + previews. |
 | `.claude/skills/zoho-classes-reels/` | Claude Code skill: brand rules + step-by-step for making new reels. |

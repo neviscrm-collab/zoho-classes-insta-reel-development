@@ -21,8 +21,9 @@ Everything renders through `reels.py` in the repo root. Run with `.venv/bin/pyth
 - **Headline:** Zoho Puvi Extrabold 76 (auto-shrinks to 64 to stay ≤3 lines), left-aligned at x=42, y=1316,
   max width 940; wrap `**like this**` to highlight in yellow. It states the crux of the clip.
 - **Colour:** Instagram-style grade (`GRADE` for YouTube 1920×820 sources, `VGRADE` for flat vertical camera clips).
-- **Closing (every reel):** `closing/end.mp4`, 5.7 s — Zoho Classes logo draws on, wordmark types in, logo lifts
-  and a `zoho.to/Classes` link pill appears. Video crossfades into it over 0.4 s. Do not use an
+- **Closing (every reel):** `closing/end.mp4`, 5.7 s — the designer's animation
+  (`closing/closing.html`, a verbatim copy of `classes-logo-animation/index.html`): the logo grows as one line from
+  a dot, the wordmark types in, then the `zoho.to/Classes` pill appears. Video crossfades into it over 0.4 s. Do not use an
   "Out now on YouTube" screen.
 - Audio is loudness-normalised to −14 LUFS; the closing uses intro music from the YouTube source (4.0 s onward).
 
@@ -52,4 +53,6 @@ Everything renders through `reels.py` in the repo root. Run with `.venv/bin/pyth
 ## Layout checks
 - `--still` renders one frame per reel (fast) to `output/<id>_white_still.jpg`.
 - Faces are auto-centred per shot; if a face hits the top-left logo or the chip, swap the shot or adjust segs.
-- Changing the closing: edit `closing/closing.html`, then `.venv/bin/python tools/build_closing.py`.
+- Changing the closing: copy the new `index.html` over `closing/closing.html` (don't edit it; reel sizing lives in
+  `REEL_CSS` in `tools/build_closing.py`), check with `tools/build_closing.py --stills`, then run it without the
+  flag and re-render every reel.
