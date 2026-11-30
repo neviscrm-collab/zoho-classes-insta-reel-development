@@ -1,0 +1,6 @@
+numpy>=2
+opencv-python-headless>=4.10,<5    # 5.x drops CascadeClassifier (face tracking)
+pillow>=10
+imageio-ffmpeg>=0.6                # static ffmpeg 7.1 with libx264 + vibrance
+playwright>=1.45                   # only for tools/build_closing.py (uses installed Chrome)
+yt-dlp>=2026.11                    # only for tools/fetch_source.sh

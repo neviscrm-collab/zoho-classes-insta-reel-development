@@ -1,0 +1,7 @@
+.venv/
+work/
+__pycache__/
+.DS_Store
+fonts/
+sources/A011_10151333_C043.mp4
+output/*_still.jpg
