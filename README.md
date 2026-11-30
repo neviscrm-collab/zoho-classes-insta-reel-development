@@ -39,7 +39,7 @@ installed in `~/Library/Fonts` or copied into `./fonts/` (fonts are not committe
 | ZohoClasses_03-ai-teacher-toolkit | 2:52–3:40 (2 cuts) | Teachers record lessons and build quizzes with AI on Zoho Classes |
 | ZohoClasses_04-like-duolingo | 3:51–4:26 (2 cuts) | "Like Duolingo for school subjects" |
 | ZohoClasses_05-100-notebooks | 4:34–5:03 (2 cuts) | One school saves 100 notebooks a year |
-| ZohoClasses_06-quietest-child | 5:25–5:46 | A smartboard tug of war got even the quietest child responding |
+| ZohoClasses_06-quietest-child | 5:25–5:47 | A smartboard tug of war got even the quietest child responding |
 | ZohoClasses_07-heart-of-education | 5:57–6:15 | "It is the heart of education." |
 | ZohoClasses_08-english-tug-of-war | raw clip A011_10151333_C043 | Children in Chennai CBSE schools learn English through Zoho Classes! |
 | Basker Chem | 2:25–2:53 | A chemistry teacher calls Zoho Classes a boon for today's generation |

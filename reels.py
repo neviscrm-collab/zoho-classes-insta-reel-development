@@ -59,7 +59,7 @@ REELS = [
          headline='"Like Duolingo for school subjects": students love **Zoho Classes** microlearning'),
     dict(id='05-100-notebooks', segs=[(274.2, 287.3), (295.7, 303.6)], chip='Lesson plans & tracking',
          headline='One school saves **100 notebooks a year** with Zoho Classes'),
-    dict(id='06-quietest-child', segs=[(325.9, 346.4)], chip='Live classroom games',
+    dict(id='06-quietest-child', segs=[(325.9, 346.9)], chip='Live classroom games',
          headline='A smartboard tug of war got even the **quietest child** responding'),
     dict(id='07-heart-of-education', segs=[(357.1, 375.25)], tail=1.05, chip='Teacher & student friendly',
          headline='"It is the heart of education." Teachers on **Zoho Classes**'),
